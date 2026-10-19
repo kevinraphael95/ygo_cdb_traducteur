@@ -999,7 +999,7 @@ async function saveCurrentCard() {
   const name_fr = $('editNameFr').value;
   const desc_fr = $('editDescFr').value;
   const info = readInfoForm(card);
-  const infoChanged = !infoEqual(info, card.fr_info);
+  const infoChanged = true;
 
   let ok;
   try { ok = await ensureFileHandle(); }
